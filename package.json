@@ -1,0 +1,29 @@
+{
+  "name": "fabindia-playwright-automation",
+  "version": "1.0.0",
+  "description": "Enterprise Playwright TypeScript automation suite for Fabindia (Search, PLP, Filters, Quick Add & Cart)",
+  "private": true,
+  "scripts": {
+    "test": "PLAYWRIGHT_HTML_OPEN=never playwright test",
+    "test:headed": "PLAYWRIGHT_HTML_OPEN=never playwright test --headed",
+    "test:search": "PLAYWRIGHT_HTML_OPEN=never playwright test tests/ui-testing/search/tc-srch-001-cotton-printed-short-kurta.spec.ts",
+    "test:search:headed": "PLAYWRIGHT_HTML_OPEN=never playwright test tests/ui-testing/search/tc-srch-001-cotton-printed-short-kurta.spec.ts --headed",
+    "test:pdp": "PLAYWRIGHT_HTML_OPEN=never playwright test tests/ui-testing/pdp/tc-pdp-002-product-detail-flow.spec.ts",
+    "test:pdp:headed": "PLAYWRIGHT_HTML_OPEN=never playwright test tests/ui-testing/pdp/tc-pdp-002-product-detail-flow.spec.ts --headed",
+    "test:cart": "PLAYWRIGHT_HTML_OPEN=never playwright test tests/ui-testing/cart/tc-cart-003-bag-and-checkout.spec.ts",
+    "test:cart:headed": "PLAYWRIGHT_HTML_OPEN=never playwright test tests/ui-testing/cart/tc-cart-003-bag-and-checkout.spec.ts --headed",
+    "test:cart:repeat": "PLAYWRIGHT_HTML_OPEN=never playwright test tests/ui-testing/cart/tc-cart-003-bag-and-checkout.spec.ts --headed --repeat-each=2",
+    "test:auth": "PLAYWRIGHT_HTML_OPEN=never playwright test tests/ui-testing/auth/tc-auth-004-login-panel.spec.ts",
+    "test:auth:headed": "PLAYWRIGHT_HTML_OPEN=never playwright test tests/ui-testing/auth/tc-auth-004-login-panel.spec.ts --headed",
+    "test:auth:repeat": "PLAYWRIGHT_HTML_OPEN=never playwright test tests/ui-testing/auth/tc-auth-004-login-panel.spec.ts --headed --repeat-each=2",
+    "test:repeat:headed": "PLAYWRIGHT_HTML_OPEN=never playwright test --headed --repeat-each=2",
+    "test:seed": "PLAYWRIGHT_HTML_OPEN=never playwright test tests/seed.spec.ts",
+    "typecheck": "tsc --noEmit",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0-alpha-2026-11-18",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.2"
+  }
+}
